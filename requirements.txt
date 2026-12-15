@@ -1,0 +1,9 @@
+ultralytics
+streamlit
+opencv-python
+numpy
+pandas
+Pillow
+plotly
+streamlit-webrtc
+av
